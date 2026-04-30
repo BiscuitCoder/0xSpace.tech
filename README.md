@@ -31,6 +31,13 @@ At the same time, you must rely on this document to configure your project. You 
 
 <br/>
 
+## Repository & branches
+
+- **Default branch:** `master` — integration branch for ongoing work; feature work should happen on topic branches and land via pull request.
+- **Branch workflow (中文):** see [docs/BRANCH.md](docs/BRANCH.md) for how we use `master`, naming tips, and common `git` commands.
+
+<br/>
+
 ## Quick Start
 
 **npx**

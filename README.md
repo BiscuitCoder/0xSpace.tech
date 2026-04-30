@@ -15,6 +15,12 @@
 
 <br/>
 
+## 本仓库说明（master 分支）
+
+本分支在 **vuepress-theme-reco 2.x** 主题 monorepo 基础上，包含 **`docs/`** 下的 VuePress 文档站点源码（配置位于 `docs/.vuepress`）。默认主线分支为 **`master`**；分支用途、目录结构与常用命令详见 **[master 分支说明](./BRANCH-master.md)**。
+
+<br/>
+
 ## 🔥 vuepress-theme-reco
 
 > This is reco theme 2.0, and the 1.0 repository has been migrated to [vuepress-theme-reco-1.x](https://github.com/vuepress-reco/vuepress-theme-reco-1.x)
